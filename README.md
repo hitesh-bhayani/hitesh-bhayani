@@ -1,65 +1,54 @@
-# 🚀 Hitesh Bhayani
-### **Lead Frontend Engineer · Enterprise SaaS · Platform Migrations · AI-Augmented Engineering**
+# Hitesh Bhayani
 
-Frontend engineer with **10 years** in enterprise SaaS, EdTech and real-time gaming, currently leading a team of 4 at TapClicks. I take on the work that has stalled or has no owner — a mid-flight framework migration, a security clean-up — and turn it into something the team can keep running without me.
+### Lead Frontend / Full-Stack Engineer · AI-augmented engineering · Platform migrations
 
----
-
-## 🏗️ What I'm working on
-**Lead Frontend Engineer @ TapClicks** (Oct 2024 – Present)
-
-- **Platform migration:** Took over a stalled **AngularJS → Vue** migration of the core reporting platform and carried it to production — dashboards, widgets, Report Studio and export — for **500+ enterprise accounts**, including a full rewrite of a core service that could not be ported incrementally.
-- **No downtime:** Ran legacy and modern stacks side by side, module by module, so feature work continued throughout. Shipped Pivot Table, PowerPoint export and Permalink inside the migration window.
-- **Leverage:** Built the shared component library and design system (Buefy + custom) the platform now runs on; introduced code splitting and lazy loading, and used P95/P99 benchmarking to find and fix production bottlenecks.
-- **Application security:** Started the team's security remediation program and added a **Semgrep gate to CI** that blocks only newly introduced issues, so legacy noise doesn't punish the team.
-- **Agentic engineering:** Built an agentic PR-review workflow (Jira ticket + PR + related changes → requirement coverage, regressions, conflicts) with a human making the final call, and a **Claude API** tool that builds demo dashboards through the product's own APIs and verifies them via a Chrome extension.
+Engineer with **10 years** in enterprise SaaS, EdTech and real-time gaming, currently leading a team of 4 at TapClicks. I take on work that has stalled or has no owner, such as a mid-flight framework migration or a security clean-up, and turn it into something the team can keep running without me. Based in Bengaluru.
 
 ---
 
-## 🛠️ Before this
-- **SportyBet (Apertum Online) — Senior Frontend Engineer:** cut load time **30%** and grew engagement **25%** on the platform's highest-traffic surface (Vue.js, GSAP).
-- **upGrad — Senior Software Engineer:** rebuilt core marketing pages in Next.js with SSR, lifting visitor-to-lead conversion **20%** and lead-to-payment **5%**.
-- **TapClicks (ReportGarden) — Full Stack Developer:** built the charting library, form engine and data tables the product still runs on; cut production outages **~50%**. Recruited back in 2024 to lead the frontend.
+## Selected work
+
+| Project | What it shows | Stack | Links |
+|---|---|---|---|
+| [**agentic-pr-review**](https://github.com/hitesh-bhayani/agentic-pr-review) | A GitHub Action that checks a pull request against the ticket it claims to implement, using Claude: requirement coverage, likely regressions and overlap with other open PRs, in one comment that updates on every push. A human makes the final call. | JavaScript, GitHub Actions, Claude API | [Live page](https://hitesh-bhayani.github.io/agentic-pr-review/) |
+| [**signals-playground**](https://github.com/hitesh-bhayani/signals-playground) | The same reactive graph and benchmarks on Vue reactivity, Preact Signals, Solid, alien-signals and the TC39 Signals polyfill: glitch-freedom, lazy vs eager evaluation and batching, side by side. | JavaScript, Vite | [Live demo](https://hitesh-bhayani.github.io/signals-playground/) |
+| [**MindVault**](https://github.com/hitesh-bhayani/MindVault) | A local bookmark manager that tags links with a language model running on your own machine, so nothing leaves it. | Python, FastHTML, SQLite, Ollama | |
+| [**MetaShield**](https://github.com/hitesh-bhayani/metashield) | Inspect, edit and export metadata for images and PDFs entirely in the browser. Nothing is uploaded. | React, TypeScript, Vite | [Live demo](https://hitesh-bhayani.github.io/metashield/) |
+
+Two smaller apps built in about 30 minutes each, as quick exercises with an AI-assisted workflow: [Focus Flow](https://github.com/hitesh-bhayani/focus-flow) ([live](https://hitesh-bhayani.github.io/focus-flow/)) and [Crypto Pulse](https://github.com/hitesh-bhayani/crypto-pulse) ([live](https://hitesh-bhayani.github.io/crypto-pulse/)).
 
 ---
 
-## 🧩 Open source
-- [**agentic-pr-review**](https://github.com/hitesh-bhayani/agentic-pr-review) — GitHub Action that checks a pull request against its linked GitHub/Jira ticket with Claude: requirement coverage, likely regressions and overlap with other open PRs, in one comment that updates on every push. A human makes the final call.
-- [**signals-playground**](https://github.com/hitesh-bhayani/signals-playground) — The same reactive graph and benchmarks on Vue reactivity, Preact Signals, Solid, alien-signals and the TC39 Signals polyfill: glitch-freedom, lazy vs eager evaluation and batching, side by side. [[Live](https://hitesh-bhayani.github.io/signals-playground/)]
+## Experience
+
+**Lead Frontend Engineer, TapClicks** (Oct 2024 to present)
+
+- **Platform migration:** took over a stalled **AngularJS to Vue** migration of the core reporting platform and carried it to production (dashboards, widgets, Report Studio and export) for **500+ enterprise accounts**, including a full rewrite of a core service that could not be ported incrementally.
+- **No downtime:** ran legacy and modern stacks side by side, module by module, so feature work continued throughout. Shipped Pivot Table, PowerPoint export and Permalink inside the migration window.
+- **Leverage:** built the shared component library and design system the platform now runs on; introduced code splitting and lazy loading, and used P95/P99 benchmarking to find and fix production bottlenecks.
+- **Application security:** started the team's security remediation program and added a **Semgrep gate to CI** that blocks only newly introduced issues, so legacy noise does not punish the team.
+- **Agentic engineering:** built an agentic PR-review workflow (Jira ticket, PR and related changes in; requirement coverage, regressions and conflicts out) with a human making the final call, and a Claude API tool that builds demo dashboards through the product's own APIs and verifies them with a Chrome extension.
+
+**Before this**
+
+- **SportyBet (Apertum Online), Senior Frontend Engineer:** cut load time **30%** and grew engagement **25%** on the platform's highest-traffic surface (Vue.js, GSAP).
+- **upGrad, Senior Software Engineer:** rebuilt core marketing pages in Next.js with SSR, lifting visitor-to-lead conversion **20%** and lead-to-payment **5%**.
+- **TapClicks (ReportGarden), Full Stack Developer:** built the charting library, form engine and data tables the product still runs on; cut production outages by about **50%**. Recruited back in 2024 to lead the frontend.
 
 ---
 
-## ⚡ AI-Delivery Sprint
-Small, polished apps taken from scaffold to live deploy with an AI-assisted workflow — each in **under 30 minutes**.
+## Stack
 
-- [Focus Flow](https://github.com/hitesh-bhayani/focus-flow) — Minimalist Pomodoro timer. [[Live](https://hitesh-bhayani.github.io/focus-flow/)]
-- [Crypto Pulse](https://github.com/hitesh-bhayani/crypto-pulse) — Real-time market dashboard. [[Live](https://hitesh-bhayani.github.io/crypto-pulse/)]
-- [MetaShield](https://github.com/hitesh-bhayani/metashield) — In-browser metadata inspector & editor for images and PDFs. [[Live](https://hitesh-bhayani.github.io/metashield/)]
+- **Frontend:** Vue.js, React, Next.js, TypeScript, JavaScript (ES6+), AngularJS, SSR, D3.js, design systems
+- **AI:** Claude / Anthropic API, MCP, agentic coding workflows (Claude Code, Cursor), multi-agent review pipelines
+- **Backend and tools:** Node.js, Python, PHP, REST APIs, MongoDB, Jest, Cypress, Docker, CI/CD, Semgrep
 
-Also building [**MindVault**](https://github.com/hitesh-bhayani/MindVault) — a local, AI-powered knowledge vault (Python, FastHTML, SQLite, local LLM auto-tagging via Ollama).
+## Next
 
----
-
-## 💻 Stack
-- **Frontend:** Vue.js (Vuex), React, Next.js, TypeScript, JavaScript (ES6+), AngularJS, SSR, D3.js, amCharts, design systems
-- **AI:** Claude / Anthropic API, MCP, agentic coding (Claude Code, Cursor), multi-agent review pipelines
-- **Backend & Tools:** Node.js, PHP, Python, REST APIs, MongoDB, Jest, Cypress, Docker, CI/CD, Semgrep
+Building in public over the coming months: Python and FastAPI services, MCP servers and LLM evaluation harnesses, one repository at a time.
 
 ---
 
-## 📊 My GitHub Pulse
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hitesh-bhayani&theme=radical&show_icons=true&hide_border=false&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hitesh-bhayani&theme=radical&hide_border=false" width="48%" />
-</p>
+[LinkedIn](https://linkedin.com/in/hiteshbhayani) · [Email](mailto:hiteshbhayani28@gmail.com)
 
----
-
-## 🌐 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hiteshbhayani) 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hiteshbhayani28@gmail.com)
-
----
-<p align="center">
-  <i>Targeting Staff / Lead Frontend roles where architecture, migration risk and mentorship meet.</i>
-</p>
+*Open to Lead and Staff roles across frontend and full-stack, where architecture, migration risk and mentorship meet.*
