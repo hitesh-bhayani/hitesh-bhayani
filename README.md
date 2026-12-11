@@ -1,8 +1,8 @@
 # Hitesh Bhayani
 
-**Lead Frontend Engineer** · Vue · React · TypeScript · Bengaluru
+**Senior Software Engineer · Frontend lead** · Vue · React · TypeScript · Bengaluru
 
-10 years building frontend for SaaS, EdTech and real-time gaming. I lead the frontend team at TapClicks, where we moved a large AngularJS app to Vue without disrupting live customers.
+10 years building frontend for SaaS, EdTech and real-time gaming. At TapClicks I lead the frontend team of 4, where we moved a large AngularJS app to Vue without disrupting live customers.
 
 ## Projects
 
